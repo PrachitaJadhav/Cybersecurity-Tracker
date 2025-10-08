@@ -1,0 +1,2073 @@
+<?xml version='1.0' encoding='utf-8' ?>
+
+<!-- build 20252.25.0514.2217                               -->
+<workbook original-version='18.1' source-build='2025.2.0 (20252.25.0514.2217)' source-platform='win' version='18.1' xmlns:user='http://www.tableausoftware.com/xml/user'>
+  <document-format-change-manifest>
+    <AccessibleZoneTabOrder />
+    <AnimationOnByDefault />
+    <AutoCreateAndUpdateDSDPhoneLayouts />
+    <MarkAnimation />
+    <ObjectModelEncapsulateLegacy />
+    <ObjectModelExtractV2 />
+    <ObjectModelTableType />
+    <SchemaViewerObjectModel />
+    <SetMembershipControl />
+    <SheetIdentifierTracking />
+    <SortTagCleanup />
+    <_.fcp.VConnDownstreamExtractsWithWarnings.true...VConnDownstreamExtractsWithWarnings />
+    <WindowsPersistSimpleIdentifiers />
+  </document-format-change-manifest>
+  <preferences>
+    <preference name='ui.encoding.shelf.height' value='24' />
+    <preference name='ui.shelf.height' value='26' />
+  </preferences>
+  <datasources>
+    <datasource caption='Data (Cybersecurity Threats)' inline='true' name='federated.0dvt7n40rnx13w110wx051m1xsxl' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='Cybersecurity Threats' name='excel-direct.0uj7zhc15zz36v1at2n1011s3r9c'>
+            <connection class='excel-direct' cleaning='no' compat='no' dataRefreshTime='' filename='C:/Users/Prachita Jadhav/OneDrive/Desktop/IT Vedant/Tableau/Cybersecurity Threats.xlsx' interpretationMode='0' password='' server='' validate='no' />
+          </named-connection>
+        </named-connections>
+        <relation connection='excel-direct.0uj7zhc15zz36v1at2n1011s3r9c' name='Data' table='[Data$]' type='table'>
+          <columns gridOrigin='A1:T3001:no:A1:T3001:0' header='yes' outcome='6'>
+            <column datatype='integer' name='ID' ordinal='0' />
+            <column datatype='integer' name='Year' ordinal='1' />
+            <column datatype='string' name='Attack Type' ordinal='2' />
+            <column datatype='string' name='Target Industry' ordinal='3' />
+            <column datatype='real' name='Financial Loss (in Million $)' ordinal='4' />
+            <column datatype='integer' name='Number of Affected Users' ordinal='5' />
+            <column datatype='string' name='Attack Source' ordinal='6' />
+            <column datatype='string' name='Security Vulnerability Type' ordinal='7' />
+            <column datatype='string' name='Defense Mechanism Used' ordinal='8' />
+            <column datatype='integer' name='Incident Resolution Time (in Hours)' ordinal='9' />
+            <column datatype='integer' name='network_packet_size' ordinal='10' />
+            <column datatype='string' name='protocol_type' ordinal='11' />
+            <column datatype='integer' name='login_attempts' ordinal='12' />
+            <column datatype='real' name='session_duration' ordinal='13' />
+            <column datatype='string' name='encryption_used' ordinal='14' />
+            <column datatype='real' name='ip_reputation_score' ordinal='15' />
+            <column datatype='integer' name='failed_logins' ordinal='16' />
+            <column datatype='string' name='browser_type' ordinal='17' />
+            <column datatype='integer' name='unusual_time_access' ordinal='18' />
+            <column datatype='integer' name='attack_detected' ordinal='19' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[Data]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='integer' name='context'>0</attribute>
+              <attribute datatype='string' name='gridOrigin'>&quot;A1:T3001:no:A1:T3001:0&quot;</attribute>
+              <attribute datatype='boolean' name='header'>true</attribute>
+              <attribute datatype='integer' name='outcome'>6</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>ID</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[ID]</local-name>
+            <parent-name>[Data]</parent-name>
+            <remote-alias>ID</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[Data_B16E130CF288454F98ACB2DB9F40A32E]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Year</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Year]</local-name>
+            <parent-name>[Data]</parent-name>
+            <remote-alias>Year</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[Data_B16E130CF288454F98ACB2DB9F40A32E]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Attack Type</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Attack Type]</local-name>
+            <parent-name>[Data]</parent-name>
+            <remote-alias>Attack Type</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RIN_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Data_B16E130CF288454F98ACB2DB9F40A32E]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Target Industry</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Target Industry]</local-name>
+            <parent-name>[Data]</parent-name>
+            <remote-alias>Target Industry</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RIN_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Data_B16E130CF288454F98ACB2DB9F40A32E]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Financial Loss (in Million $)</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[Financial Loss (in Million $)]</local-name>
+            <parent-name>[Data]</parent-name>
+            <remote-alias>Financial Loss (in Million $)</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <object-id>[Data_B16E130CF288454F98ACB2DB9F40A32E]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Number of Affected Users</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Number of Affected Users]</local-name>
+            <parent-name>[Data]</parent-name>
+            <remote-alias>Number of Affected Users</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[Data_B16E130CF288454F98ACB2DB9F40A32E]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Attack Source</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Attack Source]</local-name>
+            <parent-name>[Data]</parent-name>
+            <remote-alias>Attack Source</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RIN_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Data_B16E130CF288454F98ACB2DB9F40A32E]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Security Vulnerability Type</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Security Vulnerability Type]</local-name>
+            <parent-name>[Data]</parent-name>
+            <remote-alias>Security Vulnerability Type</remote-alias>
+            <ordinal>7</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RIN_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Data_B16E130CF288454F98ACB2DB9F40A32E]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Defense Mechanism Used</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Defense Mechanism Used]</local-name>
+            <parent-name>[Data]</parent-name>
+            <remote-alias>Defense Mechanism Used</remote-alias>
+            <ordinal>8</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RIN_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Data_B16E130CF288454F98ACB2DB9F40A32E]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Incident Resolution Time (in Hours)</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Incident Resolution Time (in Hours)]</local-name>
+            <parent-name>[Data]</parent-name>
+            <remote-alias>Incident Resolution Time (in Hours)</remote-alias>
+            <ordinal>9</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[Data_B16E130CF288454F98ACB2DB9F40A32E]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>network_packet_size</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[network_packet_size]</local-name>
+            <parent-name>[Data]</parent-name>
+            <remote-alias>network_packet_size</remote-alias>
+            <ordinal>10</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[Data_B16E130CF288454F98ACB2DB9F40A32E]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>protocol_type</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[protocol_type]</local-name>
+            <parent-name>[Data]</parent-name>
+            <remote-alias>protocol_type</remote-alias>
+            <ordinal>11</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RIN_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Data_B16E130CF288454F98ACB2DB9F40A32E]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>login_attempts</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[login_attempts]</local-name>
+            <parent-name>[Data]</parent-name>
+            <remote-alias>login_attempts</remote-alias>
+            <ordinal>12</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[Data_B16E130CF288454F98ACB2DB9F40A32E]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>session_duration</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[session_duration]</local-name>
+            <parent-name>[Data]</parent-name>
+            <remote-alias>session_duration</remote-alias>
+            <ordinal>13</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <object-id>[Data_B16E130CF288454F98ACB2DB9F40A32E]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>encryption_used</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[encryption_used]</local-name>
+            <parent-name>[Data]</parent-name>
+            <remote-alias>encryption_used</remote-alias>
+            <ordinal>14</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RIN_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Data_B16E130CF288454F98ACB2DB9F40A32E]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>ip_reputation_score</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[ip_reputation_score]</local-name>
+            <parent-name>[Data]</parent-name>
+            <remote-alias>ip_reputation_score</remote-alias>
+            <ordinal>15</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <object-id>[Data_B16E130CF288454F98ACB2DB9F40A32E]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>failed_logins</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[failed_logins]</local-name>
+            <parent-name>[Data]</parent-name>
+            <remote-alias>failed_logins</remote-alias>
+            <ordinal>16</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[Data_B16E130CF288454F98ACB2DB9F40A32E]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>browser_type</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[browser_type]</local-name>
+            <parent-name>[Data]</parent-name>
+            <remote-alias>browser_type</remote-alias>
+            <ordinal>17</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RIN_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Data_B16E130CF288454F98ACB2DB9F40A32E]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>unusual_time_access</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[unusual_time_access]</local-name>
+            <parent-name>[Data]</parent-name>
+            <remote-alias>unusual_time_access</remote-alias>
+            <ordinal>18</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[Data_B16E130CF288454F98ACB2DB9F40A32E]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>attack_detected</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[attack_detected]</local-name>
+            <parent-name>[Data]</parent-name>
+            <remote-alias>attack_detected</remote-alias>
+            <ordinal>19</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[Data_B16E130CF288454F98ACB2DB9F40A32E]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column datatype='string' name='[Attack Source]' role='dimension' type='nominal' />
+      <column datatype='real' name='[Financial Loss (in Million $)]' role='measure' type='quantitative' />
+      <column datatype='integer' name='[ID]' role='dimension' type='ordinal' />
+      <column datatype='string' name='[Target Industry]' role='dimension' type='nominal' />
+      <column datatype='integer' name='[Year]' role='dimension' type='quantitative' />
+      <column caption='Data' datatype='table' name='[__tableau_internal_object_id__].[Data_B16E130CF288454F98ACB2DB9F40A32E]' role='measure' type='quantitative' />
+      <column caption='Attack Detected' datatype='integer' name='[attack_detected]' role='measure' type='quantitative' />
+      <column caption='Browser Type' datatype='string' name='[browser_type]' role='dimension' type='nominal' />
+      <column caption='Encryption Used' datatype='string' name='[encryption_used]' role='dimension' type='nominal' />
+      <column caption='Failed Logins' datatype='integer' name='[failed_logins]' role='measure' type='quantitative' />
+      <column caption='Ip Reputation Score' datatype='real' name='[ip_reputation_score]' role='measure' type='quantitative' />
+      <column caption='Login Attempts' datatype='integer' name='[login_attempts]' role='measure' type='quantitative' />
+      <column caption='Network Packet Size' datatype='integer' name='[network_packet_size]' role='measure' type='quantitative' />
+      <column caption='Protocol Type' datatype='string' name='[protocol_type]' role='dimension' type='nominal' />
+      <column caption='Session Duration' datatype='real' name='[session_duration]' role='measure' type='quantitative' />
+      <column caption='Unusual Time Access' datatype='integer' name='[unusual_time_access]' role='measure' type='quantitative' />
+      <column-instance column='[Attack Source]' derivation='None' name='[none:Attack Source:nk]' pivot='key' type='nominal' />
+      <column-instance column='[Target Industry]' derivation='None' name='[none:Target Industry:nk]' pivot='key' type='nominal' />
+      <column-instance column='[encryption_used]' derivation='None' name='[none:encryption_used:nk]' pivot='key' type='nominal' />
+      <column-instance column='[Financial Loss (in Million $)]' derivation='Sum' name='[sum:Financial Loss (in Million $):qk]' pivot='key' type='quantitative' />
+      <column-instance column='[attack_detected]' derivation='Sum' name='[sum:attack_detected:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[failed_logins]' derivation='Sum' name='[sum:failed_logins:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[login_attempts]' derivation='Sum' name='[sum:login_attempts:qk]' pivot='key' type='quantitative' />
+      <extract _.fcp.VConnDownstreamExtractsWithWarnings.true...user-specific='false' count='-1' enabled='true' object-id='' units='records'>
+        <connection access_mode='readonly' author-locale='en_US' class='hyper' dbname='C:/Users/Prachita Jadhav/OneDrive/Desktop/IT Vedant/Tableau/Cybersecurity Incidents Tracker.twb Files/Data/TableauTemp/#TableauTemp_0h50qqj0uxskad1df0gqg0m2tnf8.hyper' default-settings='hyper' schema='Extract' sslmode='' tablename='Extract' update-time='10/06/2025 06:33:09 PM' username='tableau_internal_user'>
+          <relation name='Extract' table='[Extract].[Extract]' type='table' />
+          <metadata-records>
+            <metadata-record class='column'>
+              <remote-name>ID</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[ID]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>ID</remote-alias>
+              <ordinal>0</ordinal>
+              <family>Data</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>3000</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Data_B16E130CF288454F98ACB2DB9F40A32E]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Year</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[Year]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Year</remote-alias>
+              <ordinal>1</ordinal>
+              <family>Data</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>10</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Data_B16E130CF288454F98ACB2DB9F40A32E]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Attack Type</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Attack Type]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Attack Type</remote-alias>
+              <ordinal>2</ordinal>
+              <family>Data</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>6</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='1' name='LEN_RIN_S2' />
+              <object-id>[Data_B16E130CF288454F98ACB2DB9F40A32E]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Target Industry</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Target Industry]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Target Industry</remote-alias>
+              <ordinal>3</ordinal>
+              <family>Data</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>7</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='1' name='LEN_RIN_S2' />
+              <object-id>[Data_B16E130CF288454F98ACB2DB9F40A32E]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Financial Loss (in Million $)</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[Financial Loss (in Million $)]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Financial Loss (in Million $)</remote-alias>
+              <ordinal>4</ordinal>
+              <family>Data</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>1783</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Data_B16E130CF288454F98ACB2DB9F40A32E]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Number of Affected Users</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[Number of Affected Users]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Number of Affected Users</remote-alias>
+              <ordinal>5</ordinal>
+              <family>Data</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>3000</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Data_B16E130CF288454F98ACB2DB9F40A32E]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Attack Source</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Attack Source]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Attack Source</remote-alias>
+              <ordinal>6</ordinal>
+              <family>Data</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>4</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='1' name='LEN_RIN_S2' />
+              <object-id>[Data_B16E130CF288454F98ACB2DB9F40A32E]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Security Vulnerability Type</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Security Vulnerability Type]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Security Vulnerability Type</remote-alias>
+              <ordinal>7</ordinal>
+              <family>Data</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>4</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='1' name='LEN_RIN_S2' />
+              <object-id>[Data_B16E130CF288454F98ACB2DB9F40A32E]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Defense Mechanism Used</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Defense Mechanism Used]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Defense Mechanism Used</remote-alias>
+              <ordinal>8</ordinal>
+              <family>Data</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>5</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='1' name='LEN_RIN_S2' />
+              <object-id>[Data_B16E130CF288454F98ACB2DB9F40A32E]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Incident Resolution Time (in Hours)</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[Incident Resolution Time (in Hours)]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Incident Resolution Time (in Hours)</remote-alias>
+              <ordinal>9</ordinal>
+              <family>Data</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>72</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Data_B16E130CF288454F98ACB2DB9F40A32E]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>network_packet_size</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[network_packet_size]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>network_packet_size</remote-alias>
+              <ordinal>10</ordinal>
+              <family>Data</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>739</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Data_B16E130CF288454F98ACB2DB9F40A32E]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>protocol_type</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[protocol_type]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>protocol_type</remote-alias>
+              <ordinal>11</ordinal>
+              <family>Data</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>3</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='1' name='LEN_RIN_S2' />
+              <object-id>[Data_B16E130CF288454F98ACB2DB9F40A32E]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>login_attempts</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[login_attempts]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>login_attempts</remote-alias>
+              <ordinal>12</ordinal>
+              <family>Data</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>11</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Data_B16E130CF288454F98ACB2DB9F40A32E]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>session_duration</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[session_duration]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>session_duration</remote-alias>
+              <ordinal>13</ordinal>
+              <family>Data</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>3000</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Data_B16E130CF288454F98ACB2DB9F40A32E]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>encryption_used</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[encryption_used]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>encryption_used</remote-alias>
+              <ordinal>14</ordinal>
+              <family>Data</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>3</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='1' name='LEN_RIN_S2' />
+              <object-id>[Data_B16E130CF288454F98ACB2DB9F40A32E]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>ip_reputation_score</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[ip_reputation_score]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>ip_reputation_score</remote-alias>
+              <ordinal>15</ordinal>
+              <family>Data</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>3000</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Data_B16E130CF288454F98ACB2DB9F40A32E]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>failed_logins</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[failed_logins]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>failed_logins</remote-alias>
+              <ordinal>16</ordinal>
+              <family>Data</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>6</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Data_B16E130CF288454F98ACB2DB9F40A32E]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>browser_type</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[browser_type]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>browser_type</remote-alias>
+              <ordinal>17</ordinal>
+              <family>Data</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>5</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='1' name='LEN_RIN_S2' />
+              <object-id>[Data_B16E130CF288454F98ACB2DB9F40A32E]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>unusual_time_access</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[unusual_time_access]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>unusual_time_access</remote-alias>
+              <ordinal>18</ordinal>
+              <family>Data</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>2</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Data_B16E130CF288454F98ACB2DB9F40A32E]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>attack_detected</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[attack_detected]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>attack_detected</remote-alias>
+              <ordinal>19</ordinal>
+              <family>Data</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>2</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Data_B16E130CF288454F98ACB2DB9F40A32E]</object-id>
+            </metadata-record>
+          </metadata-records>
+        </connection>
+      </extract>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <style>
+        <style-rule element='mark'>
+          <encoding attr='color' field='[none:encryption_used:nk]' palette='blue_10_0' type='palette'>
+            <map to='#2a5783'>
+              <bucket>&quot;None&quot;</bucket>
+            </map>
+            <map to='#6798c1'>
+              <bucket>&quot;DES&quot;</bucket>
+            </map>
+            <map to='#b9ddf1'>
+              <bucket>&quot;AES&quot;</bucket>
+            </map>
+          </encoding>
+          <encoding attr='color' field='[:Measure Names]' palette='blue_10_0' type='palette'>
+            <map to='#2a5783'>
+              <bucket>&quot;[federated.0dvt7n40rnx13w110wx051m1xsxl].[sum:login_attempts:qk]&quot;</bucket>
+            </map>
+            <map to='#4e79a7'>
+              <bucket>&quot;[federated.0dvt7n40rnx13w110wx051m1xsxl].[sum:attack_detected:qk]&quot;</bucket>
+            </map>
+            <map to='#b9ddf1'>
+              <bucket>&quot;[federated.0dvt7n40rnx13w110wx051m1xsxl].[sum:failed_logins:qk]&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;[federated.0dvt7n40rnx13w110wx051m1xsxl].[sum:Financial Loss (in Million $):qk]&quot;</bucket>
+            </map>
+          </encoding>
+          <encoding attr='color' field='[none:Attack Source:nk]' palette='blue_10_0' type='palette'>
+            <map to='#2a5783'>
+              <bucket>&quot;Unknown&quot;</bucket>
+            </map>
+            <map to='#5081ae'>
+              <bucket>&quot;Nation-state&quot;</bucket>
+            </map>
+            <map to='#7eaed3'>
+              <bucket>&quot;Insider&quot;</bucket>
+            </map>
+            <map to='#b9ddf1'>
+              <bucket>&quot;Hacker Group&quot;</bucket>
+            </map>
+          </encoding>
+          <encoding attr='color' field='[none:Target Industry:nk]' palette='blue_10_0' type='palette'>
+            <map to='#2a5783'>
+              <bucket>&quot;Telecommunications&quot;</bucket>
+            </map>
+            <map to='#3e6c99'>
+              <bucket>&quot;Retail&quot;</bucket>
+            </map>
+            <map to='#5081ae'>
+              <bucket>&quot;IT&quot;</bucket>
+            </map>
+            <map to='#6798c1'>
+              <bucket>&quot;Healthcare&quot;</bucket>
+            </map>
+            <map to='#7eaed3'>
+              <bucket>&quot;Government&quot;</bucket>
+            </map>
+            <map to='#9ac6e4'>
+              <bucket>&quot;Education&quot;</bucket>
+            </map>
+            <map to='#b9ddf1'>
+              <bucket>&quot;Banking&quot;</bucket>
+            </map>
+          </encoding>
+        </style-rule>
+      </style>
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;India&quot;' />
+      </semantic-values>
+      <object-graph>
+        <objects>
+          <object caption='Data' id='Data_B16E130CF288454F98ACB2DB9F40A32E'>
+            <properties context=''>
+              <relation connection='excel-direct.0uj7zhc15zz36v1at2n1011s3r9c' name='Data' table='[Data$]' type='table'>
+                <columns gridOrigin='A1:T3001:no:A1:T3001:0' header='yes' outcome='6'>
+                  <column datatype='integer' name='ID' ordinal='0' />
+                  <column datatype='integer' name='Year' ordinal='1' />
+                  <column datatype='string' name='Attack Type' ordinal='2' />
+                  <column datatype='string' name='Target Industry' ordinal='3' />
+                  <column datatype='real' name='Financial Loss (in Million $)' ordinal='4' />
+                  <column datatype='integer' name='Number of Affected Users' ordinal='5' />
+                  <column datatype='string' name='Attack Source' ordinal='6' />
+                  <column datatype='string' name='Security Vulnerability Type' ordinal='7' />
+                  <column datatype='string' name='Defense Mechanism Used' ordinal='8' />
+                  <column datatype='integer' name='Incident Resolution Time (in Hours)' ordinal='9' />
+                  <column datatype='integer' name='network_packet_size' ordinal='10' />
+                  <column datatype='string' name='protocol_type' ordinal='11' />
+                  <column datatype='integer' name='login_attempts' ordinal='12' />
+                  <column datatype='real' name='session_duration' ordinal='13' />
+                  <column datatype='string' name='encryption_used' ordinal='14' />
+                  <column datatype='real' name='ip_reputation_score' ordinal='15' />
+                  <column datatype='integer' name='failed_logins' ordinal='16' />
+                  <column datatype='string' name='browser_type' ordinal='17' />
+                  <column datatype='integer' name='unusual_time_access' ordinal='18' />
+                  <column datatype='integer' name='attack_detected' ordinal='19' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+  </datasources>
+  <worksheets>
+    <worksheet name='Attack Type vs Average Financial Loss'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontalignment='1' fontcolor='#000000' fontname='Benton Sans Book' fontsize='14'>Attack Type vs Average Financial Loss</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Data (Cybersecurity Threats)' name='federated.0dvt7n40rnx13w110wx051m1xsxl' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0dvt7n40rnx13w110wx051m1xsxl'>
+            <column datatype='string' name='[Attack Type]' role='dimension' type='nominal' />
+            <column datatype='real' name='[Financial Loss (in Million $)]' role='measure' type='quantitative' />
+            <column-instance column='[Attack Type]' derivation='None' name='[none:Attack Type:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Financial Loss (in Million $)]' derivation='Sum' name='[sum:Financial Loss (in Million $):qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <format attr='display' class='0' field='[federated.0dvt7n40rnx13w110wx051m1xsxl].[sum:Financial Loss (in Million $):qk]' scope='rows' value='false' />
+          </style-rule>
+          <style-rule element='cell'>
+            <format attr='width' field='[federated.0dvt7n40rnx13w110wx051m1xsxl].[none:Attack Type:nk]' value='95' />
+          </style-rule>
+          <style-rule element='caption'>
+            <format attr='border-color' value='#000000' />
+            <format attr='border-style' value='dashed' />
+            <format attr='border-width' value='1' />
+          </style-rule>
+          <style-rule element='gridline'>
+            <format attr='line-visibility' value='on' />
+            <format attr='line-pattern-only' value='solid' />
+            <format attr='stroke-size' scope='cols' value='0' />
+            <format attr='line-visibility' scope='cols' value='off' />
+          </style-rule>
+          <style-rule element='zeroline'>
+            <format attr='line-pattern-only' scope='cols' value='solid' />
+            <format attr='stroke-size' scope='cols' value='0' />
+            <format attr='line-visibility' scope='cols' value='off' />
+          </style-rule>
+          <style-rule element='header-div'>
+            <format attr='line-visibility' scope='cols' value='on' />
+            <format attr='line-pattern-only' scope='cols' value='solid' />
+          </style-rule>
+          <style-rule element='title'>
+            <format attr='border-style' value='solid' />
+            <format attr='border-color' value='#000000' />
+            <format attr='background-color' value='#55aaff' />
+            <format attr='border-width' value='2' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.0dvt7n40rnx13w110wx051m1xsxl].[sum:Financial Loss (in Million $):qk]' />
+              <text column='[federated.0dvt7n40rnx13w110wx051m1xsxl].[sum:Financial Loss (in Million $):qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='has-stroke' value='true' />
+                <format attr='stroke-color' value='#000000' />
+              </style-rule>
+              <style-rule element='pane'>
+                <format attr='minwidth' value='-1' />
+                <format attr='maxwidth' value='-1' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.0dvt7n40rnx13w110wx051m1xsxl].[sum:Financial Loss (in Million $):qk]</rows>
+        <cols>[federated.0dvt7n40rnx13w110wx051m1xsxl].[none:Attack Type:nk]</cols>
+      </table>
+      <simple-id uuid='{08382DCE-B02B-4FB7-9DDC-54268F0BF59E}' />
+    </worksheet>
+    <worksheet name='Defense Mechanism vs Detection Rate'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontalignment='1' fontcolor='#000000' fontname='Benton Sans Book' fontsize='14'>Defense Mechanism vs Detection Rate</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Data (Cybersecurity Threats)' name='federated.0dvt7n40rnx13w110wx051m1xsxl' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0dvt7n40rnx13w110wx051m1xsxl'>
+            <column datatype='string' name='[Defense Mechanism Used]' role='dimension' type='nominal' />
+            <column caption='Failed Logins' datatype='integer' name='[failed_logins]' role='measure' type='quantitative' />
+            <column caption='Login Attempts' datatype='integer' name='[login_attempts]' role='measure' type='quantitative' />
+            <column-instance column='[Defense Mechanism Used]' derivation='None' name='[none:Defense Mechanism Used:nk]' pivot='key' type='nominal' />
+            <column-instance column='[failed_logins]' derivation='Sum' name='[sum:failed_logins:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[login_attempts]' derivation='Sum' name='[sum:login_attempts:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <encoding attr='space' class='0' field='[federated.0dvt7n40rnx13w110wx051m1xsxl].[sum:failed_logins:qk]' field-type='quantitative' fold='true' scope='rows' synchronized='true' type='space' />
+            <format attr='display' class='0' field='[federated.0dvt7n40rnx13w110wx051m1xsxl].[sum:login_attempts:qk]' scope='rows' value='false' />
+            <format attr='display' class='0' field='[federated.0dvt7n40rnx13w110wx051m1xsxl].[sum:failed_logins:qk]' scope='rows' value='false' />
+          </style-rule>
+          <style-rule element='cell'>
+            <format attr='height' field='[federated.0dvt7n40rnx13w110wx051m1xsxl].[none:Defense Mechanism Used:nk]' value='206' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='display-field-labels' scope='cols' value='false' />
+          </style-rule>
+          <style-rule element='title'>
+            <format attr='border-style' value='solid' />
+            <format attr='border-color' value='#000000' />
+            <format attr='background-color' value='#55aaff' />
+            <format attr='border-width' value='2' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.0dvt7n40rnx13w110wx051m1xsxl].[:Measure Names]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='false' />
+              </style-rule>
+              <style-rule element='pane'>
+                <format attr='minheight' value='-1' />
+                <format attr='maxheight' value='-1' />
+              </style-rule>
+            </style>
+          </pane>
+          <pane id='1' selection-relaxation-option='selection-relaxation-allow' y-axis-name='[federated.0dvt7n40rnx13w110wx051m1xsxl].[sum:login_attempts:qk]'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Area' />
+            <encodings>
+              <color column='[federated.0dvt7n40rnx13w110wx051m1xsxl].[:Measure Names]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='false' />
+              </style-rule>
+              <style-rule element='pane'>
+                <format attr='minheight' value='-1' />
+                <format attr='maxheight' value='-1' />
+              </style-rule>
+            </style>
+          </pane>
+          <pane id='2' selection-relaxation-option='selection-relaxation-allow' y-axis-name='[federated.0dvt7n40rnx13w110wx051m1xsxl].[sum:failed_logins:qk]'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Bar' />
+            <encodings>
+              <color column='[federated.0dvt7n40rnx13w110wx051m1xsxl].[:Measure Names]' />
+              <text column='[federated.0dvt7n40rnx13w110wx051m1xsxl].[sum:failed_logins:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-labels-show' value='true' />
+              </style-rule>
+              <style-rule element='pane'>
+                <format attr='minheight' value='-1' />
+                <format attr='maxheight' value='-1' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>([federated.0dvt7n40rnx13w110wx051m1xsxl].[sum:login_attempts:qk] + [federated.0dvt7n40rnx13w110wx051m1xsxl].[sum:failed_logins:qk])</rows>
+        <cols>[federated.0dvt7n40rnx13w110wx051m1xsxl].[none:Defense Mechanism Used:nk]</cols>
+      </table>
+      <simple-id uuid='{643526F6-2EDF-42ED-B12C-DB0E8942E14C}' />
+    </worksheet>
+    <worksheet name='Encryption Usage Percentages'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontalignment='1' fontcolor='#000000' fontname='Benton Sans Book' fontsize='14'>Encryption Usage Percentages</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Data (Cybersecurity Threats)' name='federated.0dvt7n40rnx13w110wx051m1xsxl' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0dvt7n40rnx13w110wx051m1xsxl'>
+            <column caption='Attack Detected' datatype='integer' name='[attack_detected]' role='measure' type='quantitative' />
+            <column caption='Encryption Used' datatype='string' name='[encryption_used]' role='dimension' type='nominal' />
+            <column-instance column='[encryption_used]' derivation='None' name='[none:encryption_used:nk]' pivot='key' type='nominal' />
+            <column-instance column='[attack_detected]' derivation='Sum' name='[sum:attack_detected:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='title'>
+            <format attr='border-style' value='solid' />
+            <format attr='border-color' value='#000000' />
+            <format attr='background-color' value='#55aaff' />
+            <format attr='border-width' value='2' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='on' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.0dvt7n40rnx13w110wx051m1xsxl].[sum:attack_detected:qk]' />
+              <size column='[federated.0dvt7n40rnx13w110wx051m1xsxl].[sum:attack_detected:qk]' />
+              <text column='[federated.0dvt7n40rnx13w110wx051m1xsxl].[none:encryption_used:nk]' />
+              <text column='[federated.0dvt7n40rnx13w110wx051m1xsxl].[sum:attack_detected:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-labels-line-first' value='true' />
+                <format attr='mark-labels-line-last' value='true' />
+                <format attr='mark-labels-range-min' value='true' />
+                <format attr='mark-labels-range-max' value='true' />
+                <format attr='mark-labels-mode' value='all' />
+                <format attr='mark-labels-range-scope' value='pane' />
+                <format attr='mark-labels-range-field' value='' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{8781CC8C-9229-4CC5-9770-46853095B07F}' />
+    </worksheet>
+    <worksheet name='Financial Loss Distribution by Attack Source'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontalignment='1' fontcolor='#000000' fontname='Benton Sans Book' fontsize='14'>Financial Loss Distribution by Attack Source</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Data (Cybersecurity Threats)' name='federated.0dvt7n40rnx13w110wx051m1xsxl' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0dvt7n40rnx13w110wx051m1xsxl'>
+            <column datatype='string' name='[Attack Source]' role='dimension' type='nominal' />
+            <column datatype='real' name='[Financial Loss (in Million $)]' role='measure' type='quantitative' />
+            <column-instance column='[Attack Source]' derivation='None' name='[none:Attack Source:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Financial Loss (in Million $)]' derivation='Sum' name='[sum:Financial Loss (in Million $):qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <manual-sort column='[federated.0dvt7n40rnx13w110wx051m1xsxl].[none:Attack Source:nk]' direction='ASC'>
+            <dictionary>
+              <bucket>&quot;Insider&quot;</bucket>
+              <bucket>&quot;Nation-state&quot;</bucket>
+              <bucket>&quot;Unknown&quot;</bucket>
+              <bucket>&quot;Hacker Group&quot;</bucket>
+            </dictionary>
+          </manual-sort>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='caption'>
+            <format attr='background-color' value='#ffffff' />
+          </style-rule>
+          <style-rule element='title'>
+            <format attr='background-color' value='#55aaff' />
+            <format attr='border-style' value='solid' />
+            <format attr='border-color' value='#000000' />
+            <format attr='border-width' value='2' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Circle' />
+            <encodings>
+              <size column='[federated.0dvt7n40rnx13w110wx051m1xsxl].[sum:Financial Loss (in Million $):qk]' />
+              <text column='[federated.0dvt7n40rnx13w110wx051m1xsxl].[none:Attack Source:nk]' />
+              <text column='[federated.0dvt7n40rnx13w110wx051m1xsxl].[sum:Financial Loss (in Million $):qk]' />
+              <color column='[federated.0dvt7n40rnx13w110wx051m1xsxl].[none:Attack Source:nk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-labels-line-first' value='true' />
+                <format attr='mark-labels-line-last' value='true' />
+                <format attr='mark-labels-range-min' value='true' />
+                <format attr='mark-labels-range-max' value='true' />
+                <format attr='mark-labels-mode' value='all' />
+                <format attr='mark-labels-range-scope' value='pane' />
+                <format attr='mark-labels-range-field' value='' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{09471659-3856-4969-B138-3A4C13D86471}' />
+    </worksheet>
+    <worksheet name='Target Industry Distribution'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontalignment='1' fontcolor='#000000' fontname='Benton Sans Book' fontsize='14'>Target Industry Distribution by Login Attempts </run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Data (Cybersecurity Threats)' name='federated.0dvt7n40rnx13w110wx051m1xsxl' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0dvt7n40rnx13w110wx051m1xsxl'>
+            <column datatype='string' name='[Target Industry]' role='dimension' type='nominal' />
+            <column caption='Login Attempts' datatype='integer' name='[login_attempts]' role='measure' type='quantitative' />
+            <column-instance column='[Target Industry]' derivation='None' name='[none:Target Industry:nk]' pivot='key' type='nominal' />
+            <column-instance column='[login_attempts]' derivation='Sum' name='[sum:login_attempts:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='table'>
+            <format attr='band-size' scope='rows' value='5' />
+          </style-rule>
+          <style-rule element='title'>
+            <format attr='border-style' value='solid' />
+            <format attr='border-color' value='#000000' />
+            <format attr='background-color' value='#55aaff' />
+            <format attr='border-width' value='2' />
+          </style-rule>
+          <style-rule element='legend-title-text'>
+            <format attr='color' field='[federated.0dvt7n40rnx13w110wx051m1xsxl].[none:Target Industry:nk]' value='Target Industry'>
+              <formatted-text>
+                <run bold='true' fontalignment='1'>Target Industry</run>
+              </formatted-text>
+            </format>
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Pie' />
+            <encodings>
+              <color column='[federated.0dvt7n40rnx13w110wx051m1xsxl].[none:Target Industry:nk]' />
+              <size column='[federated.0dvt7n40rnx13w110wx051m1xsxl].[sum:login_attempts:qk]' />
+              <text column='[federated.0dvt7n40rnx13w110wx051m1xsxl].[none:Target Industry:nk]' />
+              <text column='[federated.0dvt7n40rnx13w110wx051m1xsxl].[sum:login_attempts:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{1D002E32-F477-447F-BB65-CF5F573F13AD}' />
+    </worksheet>
+    <worksheet name='Year vs Number of Attacks'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontalignment='1' fontcolor='#000000' fontname='Benton Sans Book' fontsize='14'>Year vs Number of Attacks</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Data (Cybersecurity Threats)' name='federated.0dvt7n40rnx13w110wx051m1xsxl' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0dvt7n40rnx13w110wx051m1xsxl'>
+            <column datatype='integer' name='[Year]' role='dimension' type='quantitative' />
+            <column caption='Login Attempts' datatype='integer' name='[login_attempts]' role='measure' type='quantitative' />
+            <column-instance column='[Year]' derivation='None' name='[none:Year:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[login_attempts]' derivation='Sum' name='[sum:login_attempts:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <format attr='display' class='0' field='[federated.0dvt7n40rnx13w110wx051m1xsxl].[sum:login_attempts:qk]' scope='rows' value='false' />
+          </style-rule>
+          <style-rule element='title'>
+            <format attr='background-color' value='#55aaff' />
+            <format attr='border-style' value='solid' />
+            <format attr='border-color' value='#000000' />
+            <format attr='border-width' value='2' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <text column='[federated.0dvt7n40rnx13w110wx051m1xsxl].[sum:login_attempts:qk]' />
+            </encodings>
+            <dropline drop-when='selected' haslabel='false' x-axis='true' y-axis='true' />
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.0dvt7n40rnx13w110wx051m1xsxl].[sum:login_attempts:qk]</rows>
+        <cols>[federated.0dvt7n40rnx13w110wx051m1xsxl].[none:Year:qk]</cols>
+      </table>
+      <simple-id uuid='{BC555B49-BD52-40B3-84FA-14D06CD32B38}' />
+    </worksheet>
+  </worksheets>
+  <dashboards>
+    <dashboard enable-sort-zone-taborder='true' name='Dashboard 1'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontalignment='1' fontcolor='#000000' fontname='Copperplate Gothic Bold' fontsize='22'>Cybersecurity Incidents Tracker</run>
+            <run fontalignment='1' fontcolor='#000000' fontname='Benton Sans Book' fontsize='22'>Æ </run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <style>
+        <style-rule element='table'>
+          <format attr='background-color' value='#5dc4d0b9' />
+        </style-rule>
+        <style-rule element='dash-title'>
+          <format attr='border-color' value='#a0cbe8' />
+          <format attr='border-style' value='solid' />
+          <format attr='border-width' value='1' />
+          <format attr='color' value='#ffffff' />
+        </style-rule>
+        <style-rule element='dash-subtitle'>
+          <format attr='font-weight' value='bold' />
+          <format attr='font-size' value='24' />
+        </style-rule>
+      </style>
+      <size maxheight='860' maxwidth='1720' minheight='560' minwidth='1620' sizing-mode='range' />
+      <zones>
+        <zone h='100000' id='4' type-v2='layout-basic' w='100000' x='0' y='0'>
+          <zone h='98002' id='34' param='vert' type-v2='layout-flow' w='99034' x='483' y='999'>
+            <zone h='6867' id='35' type-v2='title' w='99034' x='483' y='999'>
+              <zone-style>
+                <format attr='border-color' value='#000000' />
+                <format attr='border-style' value='solid' />
+                <format attr='border-width' value='2' />
+                <format attr='margin' value='4' />
+              </zone-style>
+            </zone>
+            <zone h='91135' id='29' param='vert' type-v2='layout-flow' w='99034' x='483' y='7866'>
+              <zone h='91135' id='17' param='horz' type-v2='layout-flow' w='99034' x='483' y='7866'>
+                <zone h='91135' id='7' param='horz' type-v2='layout-flow' w='89378' x='483' y='7866'>
+                  <zone h='91135' id='5' type-v2='layout-basic' w='89378' x='483' y='7866'>
+                    <zone h='47476' id='3' name='Attack Type vs Average Financial Loss' w='32826' x='483' y='7866'>
+                      <zone-style>
+                        <format attr='border-color' value='#000000' />
+                        <format attr='border-style' value='solid' />
+                        <format attr='border-width' value='2' />
+                        <format attr='margin' value='4' />
+                      </zone-style>
+                    </zone>
+                    <zone h='47476' id='15' name='Target Industry Distribution' w='33313' x='33309' y='7866'>
+                      <zone-style>
+                        <format attr='border-color' value='#000000' />
+                        <format attr='border-style' value='solid' />
+                        <format attr='border-width' value='2' />
+                        <format attr='margin' value='4' />
+                      </zone-style>
+                    </zone>
+                    <zone h='43659' id='20' name='Defense Mechanism vs Detection Rate' w='33313' x='33309' y='55342'>
+                      <zone-style>
+                        <format attr='border-color' value='#000000' />
+                        <format attr='border-style' value='solid' />
+                        <format attr='border-width' value='2' />
+                        <format attr='margin' value='4' />
+                      </zone-style>
+                    </zone>
+                    <zone h='43659' id='22' name='Encryption Usage Percentages' w='23239' x='66622' y='55342'>
+                      <zone-style>
+                        <format attr='border-color' value='#000000' />
+                        <format attr='border-style' value='solid' />
+                        <format attr='border-width' value='2' />
+                        <format attr='margin' value='4' />
+                      </zone-style>
+                    </zone>
+                    <zone h='43659' id='25' name='Financial Loss Distribution by Attack Source' w='32826' x='483' y='55342'>
+                      <zone-style>
+                        <format attr='border-color' value='#000000' />
+                        <format attr='border-style' value='solid' />
+                        <format attr='border-width' value='2' />
+                        <format attr='margin' value='4' />
+                      </zone-style>
+                    </zone>
+                    <zone h='47476' id='27' name='Year vs Number of Attacks' w='23239' x='66622' y='7866'>
+                      <zone-style>
+                        <format attr='border-color' value='#000000' />
+                        <format attr='border-style' value='solid' />
+                        <format attr='border-width' value='2' />
+                        <format attr='margin' value='4' />
+                      </zone-style>
+                    </zone>
+                  </zone>
+                </zone>
+                <zone fixed-size='160' h='91135' id='16' is-fixed='true' param='vert' type-v2='layout-flow' w='9656' x='89861' y='7866'>
+                  <zone fixed-size='194' h='25219' id='18' is-fixed='true' name='Target Industry Distribution' pane-specification-id='0' param='[federated.0dvt7n40rnx13w110wx051m1xsxl].[none:Target Industry:nk]' type-v2='color' w='9414' x='89982' y='8116'>
+                    <zone-style>
+                      <format attr='border-color' value='#000000' />
+                      <format attr='border-style' value='solid' />
+                      <format attr='border-width' value='1' />
+                      <format attr='margin' value='4' />
+                      <format attr='background-color' value='#ffffff' />
+                    </zone-style>
+                  </zone>
+                  <zone fixed-size='91' h='12360' id='21' is-fixed='true' name='Defense Mechanism vs Detection Rate' pane-specification-id='1' param='[federated.0dvt7n40rnx13w110wx051m1xsxl].[:Measure Names]' type-v2='color' w='9414' x='89982' y='33335'>
+                    <zone-style>
+                      <format attr='border-color' value='#000000' />
+                      <format attr='border-style' value='solid' />
+                      <format attr='border-width' value='1' />
+                      <format attr='margin' value='4' />
+                    </zone-style>
+                  </zone>
+                  <zone fixed-size='32' h='4994' id='24' is-fixed='true' name='Encryption Usage Percentages' pane-specification-id='0' param='[federated.0dvt7n40rnx13w110wx051m1xsxl].[sum:attack_detected:qk]' type-v2='size' w='9414' x='89982' y='45695'>
+                    <zone-style>
+                      <format attr='border-color' value='#000000' />
+                      <format attr='border-style' value='none' />
+                      <format attr='border-width' value='0' />
+                      <format attr='margin' value='4' />
+                    </zone-style>
+                  </zone>
+                  <zone fixed-size='126' h='16729' id='26' is-fixed='true' name='Financial Loss Distribution by Attack Source' pane-specification-id='0' param='[federated.0dvt7n40rnx13w110wx051m1xsxl].[none:Attack Source:nk]' type-v2='color' w='9414' x='89982' y='50689'>
+                    <zone-style>
+                      <format attr='border-color' value='#000000' />
+                      <format attr='border-style' value='solid' />
+                      <format attr='border-width' value='1' />
+                      <format attr='margin' value='4' />
+                    </zone-style>
+                  </zone>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='solid' />
+                    <format attr='border-width' value='2' />
+                    <format attr='background-color' value='#ffffff' />
+                  </zone-style>
+                </zone>
+              </zone>
+            </zone>
+          </zone>
+          <zone-style>
+            <format attr='border-color' value='#000000' />
+            <format attr='border-style' value='none' />
+            <format attr='border-width' value='0' />
+            <format attr='margin' value='8' />
+          </zone-style>
+        </zone>
+      </zones>
+      <devicelayouts>
+        <devicelayout auto-generated='true' name='Phone'>
+          <layout-options>
+            <title>
+              <formatted-text>
+                <run bold='true' fontalignment='1' fontcolor='#000000' fontname='Copperplate Gothic Bold' fontsize='22'>Cybersecurity Incidents Tracker</run>
+                <run fontalignment='1' fontcolor='#000000' fontname='Benton Sans Book' fontsize='22'>Æ </run>
+              </formatted-text>
+            </title>
+          </layout-options>
+          <size maxheight='2100' minheight='2100' sizing-mode='vscroll' />
+          <zones>
+            <zone h='100000' id='38' type-v2='layout-basic' w='100000' x='0' y='0'>
+              <zone h='98002' id='37' param='vert' type-v2='layout-flow' w='99034' x='483' y='999'>
+                <zone h='6867' id='35' type-v2='title' w='99034' x='483' y='999'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='solid' />
+                    <format attr='border-width' value='2' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='47476' id='3' is-fixed='true' name='Attack Type vs Average Financial Loss' w='32826' x='483' y='7866'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='solid' />
+                    <format attr='border-width' value='2' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='47476' id='15' is-fixed='true' name='Target Industry Distribution' w='33313' x='33309' y='7866'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='solid' />
+                    <format attr='border-width' value='2' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='194' h='25219' id='18' name='Target Industry Distribution' pane-specification-id='0' param='[federated.0dvt7n40rnx13w110wx051m1xsxl].[none:Target Industry:nk]' type-v2='color' w='9414' x='89982' y='8116'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='solid' />
+                    <format attr='border-width' value='1' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                    <format attr='background-color' value='#ffffff' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='47476' id='27' is-fixed='true' name='Year vs Number of Attacks' w='23239' x='66622' y='7866'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='solid' />
+                    <format attr='border-width' value='2' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='43659' id='25' is-fixed='true' name='Financial Loss Distribution by Attack Source' w='32826' x='483' y='55342'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='solid' />
+                    <format attr='border-width' value='2' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='126' h='16729' id='26' name='Financial Loss Distribution by Attack Source' pane-specification-id='0' param='[federated.0dvt7n40rnx13w110wx051m1xsxl].[none:Attack Source:nk]' type-v2='color' w='9414' x='89982' y='50689'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='solid' />
+                    <format attr='border-width' value='1' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='43659' id='20' is-fixed='true' name='Defense Mechanism vs Detection Rate' w='33313' x='33309' y='55342'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='solid' />
+                    <format attr='border-width' value='2' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='91' h='12360' id='21' name='Defense Mechanism vs Detection Rate' pane-specification-id='1' param='[federated.0dvt7n40rnx13w110wx051m1xsxl].[:Measure Names]' type-v2='color' w='9414' x='89982' y='33335'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='solid' />
+                    <format attr='border-width' value='1' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='43659' id='22' is-fixed='true' name='Encryption Usage Percentages' w='23239' x='66622' y='55342'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='solid' />
+                    <format attr='border-width' value='2' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='32' h='4994' id='24' name='Encryption Usage Percentages' pane-specification-id='0' param='[federated.0dvt7n40rnx13w110wx051m1xsxl].[sum:attack_detected:qk]' type-v2='size' w='9414' x='89982' y='45695'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+              </zone>
+              <zone-style>
+                <format attr='border-color' value='#000000' />
+                <format attr='border-style' value='none' />
+                <format attr='border-width' value='0' />
+                <format attr='margin' value='8' />
+              </zone-style>
+            </zone>
+          </zones>
+        </devicelayout>
+      </devicelayouts>
+      <simple-id uuid='{6DCD4EBB-2A78-43AF-8F0B-67C0D778F074}' />
+    </dashboard>
+  </dashboards>
+  <windows saved-dpi-scale-factor='1.25' source-height='37'>
+    <window class='worksheet' name='Attack Type vs Average Financial Loss'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.0dvt7n40rnx13w110wx051m1xsxl].[sum:Financial Loss (in Million $):qk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+      </viewpoint>
+      <simple-id uuid='{E632EEDF-DD73-4BFC-BF21-16F551D71849}' />
+    </window>
+    <window class='worksheet' name='Target Industry Distribution'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.0dvt7n40rnx13w110wx051m1xsxl].[none:Target Industry:nk]' type='color' />
+            <card pane-specification-id='0' param='[federated.0dvt7n40rnx13w110wx051m1xsxl].[sum:login_attempts:qk]' type='size' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+      </viewpoint>
+      <simple-id uuid='{6C6F0EA5-180B-47C1-80E7-C2BD38D8F24D}' />
+    </window>
+    <window class='worksheet' name='Defense Mechanism vs Detection Rate'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='100'>
+            <card pane-specification-id='1' param='[federated.0dvt7n40rnx13w110wx051m1xsxl].[:Measure Names]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+      </viewpoint>
+      <simple-id uuid='{04575C48-39F9-47E4-AC4F-71A503E7CD17}' />
+    </window>
+    <window class='worksheet' name='Year vs Number of Attacks'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+      </viewpoint>
+      <simple-id uuid='{938859DD-D7BB-4F84-BE3E-2712C6FBEB34}' />
+    </window>
+    <window class='worksheet' name='Encryption Usage Percentages'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.0dvt7n40rnx13w110wx051m1xsxl].[sum:attack_detected:qk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+      </viewpoint>
+      <simple-id uuid='{919AE872-EBCC-4F1E-B2AC-E6B669582AE3}' />
+    </window>
+    <window class='worksheet' name='Financial Loss Distribution by Attack Source'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.0dvt7n40rnx13w110wx051m1xsxl].[none:Attack Source:nk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+      </viewpoint>
+      <simple-id uuid='{5775053A-90F2-4F2F-8E59-59C367F7F24E}' />
+    </window>
+    <window class='dashboard' maximized='true' name='Dashboard 1'>
+      <viewpoints>
+        <viewpoint name='Attack Type vs Average Financial Loss'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Defense Mechanism vs Detection Rate'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Encryption Usage Percentages'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Financial Loss Distribution by Attack Source'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Target Industry Distribution'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Year vs Number of Attacks'>
+          <zoom type='entire-view' />
+        </viewpoint>
+      </viewpoints>
+      <active id='16' />
+      <simple-id uuid='{BACE0AEB-5A07-4161-93EE-45C002CA89FC}' />
+    </window>
+  </windows>
+  <thumbnails>
+    <thumbnail height='192' name='Dashboard 1' width='192'>
+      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
+    </thumbnail>
+  </thumbnails>
+</workbook>
